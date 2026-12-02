@@ -1,4 +1,7 @@
-# PlanFlow Klon
+# PlanFlow Klon — Sade sürüm
+
+> Bu sürümde menüde sadece **Üretim Holleri** ve **Denetim Çağrıları** vardır; açılış sayfası Üretim Holleri.
+> Akış Tahtası ve Üretim Kalite Kontrol ekranları bağlantılarla açılır. Tam sürümden tek farkı `app.js` içindeki `MENU`.
 
 Staj yerinde kullanılan PlanFlow ERP ekranlarının görünüşünü ve akışını örnek alarak
 sıfırdan yazılmış bir çalışma kopyası. Şirketin kodu yoktur; bütün kod burada yeniden yazılmıştır.

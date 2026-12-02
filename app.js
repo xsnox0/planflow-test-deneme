@@ -3,53 +3,14 @@
 // Yeni bir modül eklerken önce buraya bir satır ekleyin, sonra aşağıdaki
 // SAYFALAR nesnesine aynı "id" ile bir çizim fonksiyonu yazın.
 // =====================================================================
+// SADE SÜRÜM: menüde sadece Üretim Holleri ve Denetim Çağrıları var.
+// Akış Tahtası ve Üretim Kalite Kontrol menüde görünmez; bağlantılarla açılır (akis.js gizli sayfa olarak ekler).
 const MENU = [
-    { ogeler: [{ id: "dashboard", ad: "Dashboard", ikon: "view-dashboard-outline" }] },
     {
         baslik: "ÜRETİM",
         ogeler: [
-            { id: "siparisler", ad: "Siparişler", ikon: "file-document-outline" },
-            { id: "siparis-takip", ad: "Sipariş Takip", ikon: "chart-timeline-variant" },
-            { id: "siparis-tablolari", ad: "Sipariş Tabloları", ikon: "table-large" },
-            { id: "is-planlama", ad: "İş Planlama", ikon: "clipboard-text-clock-outline" },
-            { id: "operasyonlar", ad: "Operasyonlar", ikon: "cog-outline" },
-            { id: "dosya-yonetimi", ad: "Dosya Yönetimi", ikon: "folder-outline" },
-            { id: "tezgahlar", ad: "Tezgahlar", ikon: "robot-industrial-outline" },
-            { id: "tezgah-loglari", ad: "Tezgah Logları", ikon: "text-box-search-outline" },
             { id: "uretim-holleri", ad: "Üretim Holleri", ikon: "factory" },
             { id: "denetim", ad: "Denetim Çağrıları", ikon: "account-alert-outline" },
-            { id: "ust-yukleniciler", ad: "Üst Yükleniciler", ikon: "domain" },
-            { id: "alt-yukleniciler", ad: "Alt Yükleniciler", ikon: "truck-outline" },
-        ],
-    },
-    {
-        baslik: "KAYNAKLAR",
-        ogeler: [
-            { id: "personel", ad: "Personel & Kullanıcılar", ikon: "account-group-outline" },
-            { id: "departmanlar", ad: "Departmanlar", ikon: "office-building-outline" },
-            { id: "hammadde-stok", ad: "Hammadde & Stok", ikon: "package-variant-closed" },
-        ],
-    },
-    {
-        baslik: "TEDARİK",
-        ogeler: [
-            { id: "satin-alma", ad: "Satın Alma", ikon: "cart-outline" },
-            { id: "hammadde-tedarikcileri", ad: "Hammadde Tedarikçileri", ikon: "handshake-outline" },
-        ],
-    },
-    {
-        baslik: "KALİTE",
-        ogeler: [
-            { id: "uretim-kalite", ad: "Üretim Kalite Kontrol", ikon: "check-decagram-outline" },
-            { id: "giris-kalite", ad: "Giriş Kalite Kontrol", ikon: "clipboard-check-outline" },
-        ],
-    },
-    { baslik: "SEVKİYAT", ogeler: [{ id: "sevkiyat", ad: "Sevkiyat", ikon: "truck-delivery-outline" }] },
-    {
-        baslik: "SİSTEM",
-        ogeler: [
-            { id: "aktivite-loglari", ad: "Aktivite Logları", ikon: "history" },
-            { id: "operasyon-tanimlari", ad: "Operasyon Tanımları", ikon: "format-list-bulleted-type" },
         ],
     },
 ];
