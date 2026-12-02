@@ -2,6 +2,8 @@
 
 > Bu sürümde menüde sadece **Üretim Holleri** ve **Denetim Çağrıları** vardır; açılış sayfası Üretim Holleri.
 > Akış Tahtası ve Üretim Kalite Kontrol ekranları bağlantılarla açılır. Tam sürümden tek farkı `app.js` içindeki `MENU`.
+>
+> 📘 **Görselli kullanım ve Render kurulum kılavuzu:** [docs/KILAVUZ.md](docs/KILAVUZ.md)
 
 Staj yerinde kullanılan PlanFlow ERP ekranlarının görünüşünü ve akışını örnek alarak
 sıfırdan yazılmış bir çalışma kopyası. Şirketin kodu yoktur; bütün kod burada yeniden yazılmıştır.
