@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | PlanFlow Klon</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="uygulama" id="uygulama">
+        <!-- SOL MENÜ: app.js içindeki MENU tanımından kurulur -->
+        <aside class="yan-menu" id="yanMenu"></aside>
+        <div class="yan-menu-perde" id="yanMenuPerde"></div>
+
+        <div class="ana-alan">
+            <!-- ÜST ÇUBUK -->
+            <header class="ust-cubuk">
+                <button class="ikon-dugme mobil-menu-dugme" id="mobilMenuDugme" title="Menü">
+                    <i class="mdi mdi-menu"></i>
+                </button>
+                <div class="kirinti" id="kirinti">Dashboard</div>
+                <label class="arama">
+                    <i class="mdi mdi-magnify"></i>
+                    <input type="text" placeholder="Sipariş, iş emri, tedarikçi, tezgah ara..." id="aramaKutusu">
+                    <span class="kisayol">⌘ K</span>
+                </label>
+                <div class="ust-sag">
+                    <button class="ikon-dugme" title="Mesajlar"><i class="mdi mdi-email-outline"></i></button>
+                    <button class="ikon-dugme bildirim-dugme" title="Bildirimler">
+                        <i class="mdi mdi-bell-ring-outline"></i><span class="nokta"></span>
+                    </button>
+                </div>
+            </header>
+
+            <!-- SAYFA İÇERİĞİ: app.js adres çubuğundaki #sayfa'ya göre doldurur -->
+            <main class="icerik" id="icerik"></main>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="ornek-veri.js"></script>
+    <script src="bilesenler.js"></script>
+    <script src="app.js"></script>
+    <script src="sayfalar.js"></script>
+    <script src="akis-veri.js"></script>
+    <script src="akis.js"></script>
+</body>
+</html>
