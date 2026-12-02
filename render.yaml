@@ -1,0 +1,15 @@
+# Render Blueprint — PlanFlow Klon (sade sürüm) statik site
+# Render'da: New + → Blueprint → bu depoyu seç → dal: surum-sade → Apply.
+# Derleme yok: dosyalar olduğu gibi yayınlanır (index.html kök sayfa).
+services:
+  - type: web
+    name: planflow-klon-sade
+    runtime: static
+    branch: surum-sade
+    buildCommand: echo "Derleme gerekmez - duz HTML/JS"
+    staticPublishPath: .
+    headers:
+      # Yeni sürüm yüklenince tarayıcı eski dosyayı tutmasın
+      - path: /*
+        name: Cache-Control
+        value: no-cache
